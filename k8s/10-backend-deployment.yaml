@@ -19,7 +19,7 @@ spec:
         - name: ghcr-creds
       containers:
         - name: backend
-          image: ghcr.io/rrc-sp2025-adadaltmakino/module_6_part3gitops-backend:9bdc46e70aaff309fe247bf9d679118cb0008a81
+          image: ghcr.io/rrc-sp2025-adadaltmakino/module_6_part3gitops-backend:c194ce6e6eb6c508523e7a8a733f2a67e1ac9b8a
           imagePullPolicy: IfNotPresent
           ports:
             - name: http

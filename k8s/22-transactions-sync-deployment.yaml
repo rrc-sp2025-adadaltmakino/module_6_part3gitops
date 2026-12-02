@@ -18,7 +18,7 @@ spec:
         - name: ghcr-creds
       containers:
         - name: syncer
-          image: ghcr.io/rrc-sp2025-adadaltmakino/module_6_part3gitops-syncer:9bdc46e70aaff309fe247bf9d679118cb0008a81
+          image: ghcr.io/rrc-sp2025-adadaltmakino/module_6_part3gitops-syncer:c194ce6e6eb6c508523e7a8a733f2a67e1ac9b8a
           env:
             - name: SRC_URI
               value: mongodb://mongo-backend:27017
