@@ -19,7 +19,7 @@ spec:
         - name: ghcr-creds
       containers:
         - name: transactions
-          image: ghcr.io/rrc-sp2025-adadaltmakino/module_6_part3gitops-transactions:6cb482cee02c768c1bae5c249a719aa4223f037f
+          image: ghcr.io/rrc-sp2025-adadaltmakino/module_6_part3gitops-transactions:ccd1f013a268936e54305d8485056785282f63aa
           imagePullPolicy: IfNotPresent
           ports:
             - name: http
