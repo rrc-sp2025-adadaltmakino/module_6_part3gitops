@@ -19,7 +19,7 @@ spec:
         - name: ghcr-creds
       containers:
         - name: studentportfolio
-          image: ghcr.io/rrc-sp2025-adadaltmakino/module_6_part3gitops-studentportfolio:c79f86579fcbbbea6572834b50ebda489e50457e
+          image: ghcr.io/rrc-sp2025-adadaltmakino/module_6_part3gitops-studentportfolio:4a4b63a378748d1b5b97872e8681d8dc7152cf90
           imagePullPolicy: IfNotPresent
           ports:
             - name: http
